@@ -1,0 +1,10 @@
+:root {
+  --paper: #f2efe6; --ink: #101014; --accent: #19c3ff; --void: #e8442a;
+  --display: "Futura", "Futura PT", "Avenir Next", "Century Gothic", "Trebuchet MS", "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: #101014; color: var(--paper); font-family: var(--display); -webkit-font-smoothing: antialiased; user-select: none; -webkit-user-select: none; cursor: default; }
+canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+#fx { pointer-events: none; }
+#grain { position: fixed; inset: 0; pointer-events: none; opacity: .11; mix-blend-mode: multiply; background-size: 220px 220px; }
+#ui { position: fixed; inset: 0; pointer-events: none; }
